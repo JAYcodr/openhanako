@@ -153,8 +153,8 @@ export class StudioCronService {
         { idPrefix: "studio_job" },
       );
       this._storeStudioId = studioId;
+      this._importLegacyJobs(this._store, studioId);
     }
-    this._importLegacyJobs(this._store, studioId);
     return this._store;
   }
 
